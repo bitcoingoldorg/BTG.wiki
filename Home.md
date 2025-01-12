@@ -29,4 +29,5 @@ Everyone hopes that JACK LIAO will return to the community and continue to lead 
 As a friendly fork of Bitcoin, now is the right time to return to the Bitcoin community and become one of the most historic assets on the Bitcoin network.
 Returning to the Bitcoin community can gain the largest amount of funds and user support in Bitcoin. A variety of applications can be made based on the second-layer smart contract of skaling.org: payment, DEFI, gamefi, etc.
 Currently, the Korean exchange is the most important exchange for BTG. We hope to communicate with the exchange and the Korean community first to reach a consensus on the development route.
+
 Let BTG continue to grow.
