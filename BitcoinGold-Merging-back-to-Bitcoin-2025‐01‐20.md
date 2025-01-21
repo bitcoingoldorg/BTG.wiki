@@ -3,11 +3,16 @@ BitcoinGold Merging back to Bitcoin 2025-01-20
 BitcoinGold (BTG) is the only friendly fork of Bitcoin In 2017 Bitcoin civil war. It successfully protected bitcoin by the forks. Provide Plan B for Bitcoin holders, and provide free insurance by Free Air drop all coins to Bitcoin Holders. BitcoinGold friendly forked by
 1, Change the Mining algorithm from ASIC one to GPU one. Enhanced Bitcoiner to believe that Bitcoin will win, the last option is change the algorithm. Warned the Big block people, they will never win.
 Now, with the back of Jack Liao, Founder of BitcoinGold. BTG will upgrade SW, merge back to Bitcoin.
-After merged back to Bitcoin:
-1,After merged, BTG Enhances the security,The same security level as Bitcoin. Now, Exchanges require 300 confirms , around 2 days. Payment, trading, and arbitrage cannot be done.
-2, The inflation reduces to zero.
-3,Many applications will be deployed to use BTG.
+
+As the only friendly fork of Bitcoin, BTG's 2017 fork goal—to protect Bitcoin and serve as its risk-hedging insurance—has been accomplished.** Based on the current state of the global crypto market, Bitcoin will enter an era of application development in the next decade. Under Jack Liao's renewed leadership, BTG has decided to merge back into Bitcoin, becoming Bitcoin's largest native asset. The merger offers the following benefits:  
+
+1. **Enhanced Security:** After the merger, BTG achieves the same security level as Bitcoin. Currently, exchanges require 300 confirmations, taking approximately 2 days, making payments, trading, and arbitrage impossible.  
+2. **Zero Inflation:** This promotes value stability and growth.  
+3. **Development of USDG (USD Gold):** A stablecoin backed by BTG. In the first phase, it will be backed by BTG, with plans to add support for Bitcoin and gold in the future.  
+4. **Application Deployment:** Many applications will be deployed using BTG.  
+
 All these will help BitcoinGold great again.
+
 By the way, Miner can use the GPU to do AI reasoning after merged. There will be new project for AI，uses BTG as payment currency.
 
 Here is the merge details:
