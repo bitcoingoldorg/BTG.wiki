@@ -28,11 +28,15 @@ Make BTG great again.
 Q&A:
 1/ Is there a limit on the amount?
 BTG on Bitcoin Taproot: 21M. Swap: no limited. 
+
 2/ Will the new tokens be credited immediately, or how long will it take?
 Immediately. No lock.
+
 3/ Are the fees for this bridge the same as the on-chain fees, or will it be higher?
 The fee is on L2: Lightning networks or skaling.org
+
 4/ Is it compatible with MetaMask?
 Metamask doesn't support bitcoin network. We recommand to use OKX web3 wallet.
+
 5/ Is there an expiration date for the web bridge link?
 6 months.
