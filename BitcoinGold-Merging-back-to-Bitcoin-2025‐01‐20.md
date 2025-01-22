@@ -7,8 +7,11 @@ Now, with the back of Jack Liao, Founder of BitcoinGold. BTG will upgrade SW, me
 As the only friendly fork of Bitcoin, BTG's 2017 fork goal—to protect Bitcoin and serve as its risk-hedging insurance—has been accomplished.** Based on the current state of the global crypto market, Bitcoin will enter an era of application development in the next decade. Under Jack Liao's renewed leadership, BTG has decided to merge back into Bitcoin, becoming Bitcoin's largest native asset. The merger offers the following benefits:  
 
 1. **Enhanced Security:** After the merger, BTG achieves the same security level as Bitcoin. Currently, exchanges require 300 confirmations, taking approximately 2 days, making payments, trading, and arbitrage impossible.  
+
 2. **Zero Inflation:** This promotes value stability and growth.  
+
 3. **Development of USDG (USD Gold):** A stablecoin backed by BTG. In the first phase, it will be backed by BTG, with plans to add support for Bitcoin and gold in the future.  
+
 4. **Application Deployment:** Many applications will be deployed using BTG.  
 
 All these will help BitcoinGold great again.
@@ -17,11 +20,16 @@ By the way, Miner can use the GPU to do AI reasoning after merged. There will be
 
 Here is the merge details:
 1, Merge and Snapshot date:  Jan 22, 2025. Block height: the last block of Jan22, Korean time,(GMT+9).
+
 2, Merge policy: . All BTGO holds by  the exchanges that support the Merge will 1:1 swap to BTG. And the all other BTGO, needs to send to one public address. Swap according  the USD price of BTG and BTGO.All these BTGO will be sold, 50% of the fund will be used to build up trading pair. 50% to  buy BTG and burn it.
+
 We suggest the CEX:
+
 1,Suspend deposits and withdrawals one day in advance.
+
 2, After the merger, CEXS will decide the reopening date of deposits and withdrawals at CEXS own discretion.
 We suggest BTGer:
+
 If you support BTG merge back to Bitcoin. Deposit BTG to your target CEX. CEX will help you swat safely.
 Make BTG great again.
 
